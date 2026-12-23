@@ -4,7 +4,7 @@ metadata:
   name: myapp-html
 data:
   index.html: |
-    <h1>Hello from VERSION 2</h1>
+    <h1>Hello from VERSION 3</h1>
 ---
 apiVersion: apps/v1
 kind: Deployment
